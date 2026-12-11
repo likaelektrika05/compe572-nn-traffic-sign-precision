@@ -1,6 +1,6 @@
 # Neural network chip for traffic sign color detection
 
-**Lia Surguladze** with Drake Lovelady, Bryan Heraz and Nikolozi · VLSI Circuit Design (COMPE 572) · San Diego State University · Fall 2026
+**Lia Surguladze** with Drake Lovelady, Bryan Heraz and Nikoloz Chkeidze · VLSI Circuit Design (COMPE 572) · San Diego State University · Fall 2026
 
 Our team built a small neural network chip that looks at one pixel at a time and decides if it is a yellow traffic sign color. In Project 3 we built it in 16-bit fixed point. In Project 4 we made the numbers smaller, **16 → 8 → 4 bits**, and measured what that does to accuracy, chip area, power and timing in **45 nm CMOS at 200 MHz**.
 
@@ -37,7 +37,7 @@ A 3-3-1 network: 3 inputs (R, G, B) → 3 hidden neurons → 1 output neuron. Ea
 |---|---|
 | MATLAB model, training, reduced-precision neurons (`matlab/`, `rtl/`, `rtl_8bit/`, `rtl_4bit/`) | Drake Lovelady |
 | Full network integration in Verilog (`bryan_neural_network_integration*/`, `matlab/bryan_rgb_model/`) | Bryan Heraz |
-| Synthesis, place and route, DRC/LVS, post-layout simulation | Nikolozi |
+| Synthesis, place and route, DRC/LVS, post-layout simulation | Nikoloz Chkeidze |
 | **Full-system verification and the bit-width comparison** (`lia_full_system_verification/`) | **Lia Surguladze** |
 
 ## My part: full-system verification
