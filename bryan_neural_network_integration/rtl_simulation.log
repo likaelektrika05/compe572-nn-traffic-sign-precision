@@ -1,0 +1,135 @@
+TOOL:	xrun(64)	20.09-s020: Started on Nov 08, 2026 at 02:54:54 PST
+DEFINE analogLib $CDS/IC/tools/dfII/etc/cdslib/artist/analogLib
+|
+xrun: *W,DLCPTH (../cds.lib,3): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/artist/analogLib' (cds.lib command ignored).
+DEFINE US_8ths $CDS/IC/tools/dfII/etc/cdslib/sheets/US_8ths
+|
+xrun: *W,DLCPTH (../cds.lib,4): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/sheets/US_8ths' (cds.lib command ignored).
+DEFINE basic $CDS/IC/tools/dfII/etc/cdslib/basic
+|
+xrun: *W,DLCPTH (../cds.lib,5): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/basic' (cds.lib command ignored).
+DEFINE cdsDefTechLib $CDS/IC/tools/dfII/etc/cdsDefTechLib
+|
+xrun: *W,DLCPTH (../cds.lib,6): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdsDefTechLib' (cds.lib command ignored).
+xrun(64): 20.09-s020: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+DEFINE analogLib $CDS/IC/tools/dfII/etc/cdslib/artist/analogLib
+|
+xrun: *W,DLCPTH (../cds.lib,3): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/artist/analogLib' (cds.lib command ignored).
+DEFINE US_8ths $CDS/IC/tools/dfII/etc/cdslib/sheets/US_8ths
+|
+xrun: *W,DLCPTH (../cds.lib,4): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/sheets/US_8ths' (cds.lib command ignored).
+DEFINE basic $CDS/IC/tools/dfII/etc/cdslib/basic
+|
+xrun: *W,DLCPTH (../cds.lib,5): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/basic' (cds.lib command ignored).
+DEFINE cdsDefTechLib $CDS/IC/tools/dfII/etc/cdsDefTechLib
+|
+xrun: *W,DLCPTH (../cds.lib,6): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdsDefTechLib' (cds.lib command ignored).
+DEFINE analogLib $CDS/IC/tools/dfII/etc/cdslib/artist/analogLib
+|
+xrun: *W,DLCPTH (../cds.lib,3): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/artist/analogLib' (cds.lib command ignored).
+DEFINE US_8ths $CDS/IC/tools/dfII/etc/cdslib/sheets/US_8ths
+|
+xrun: *W,DLCPTH (../cds.lib,4): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/sheets/US_8ths' (cds.lib command ignored).
+DEFINE basic $CDS/IC/tools/dfII/etc/cdslib/basic
+|
+xrun: *W,DLCPTH (../cds.lib,5): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/basic' (cds.lib command ignored).
+DEFINE cdsDefTechLib $CDS/IC/tools/dfII/etc/cdsDefTechLib
+|
+xrun: *W,DLCPTH (../cds.lib,6): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdsDefTechLib' (cds.lib command ignored).
+DEFINE analogLib $CDS/IC/tools/dfII/etc/cdslib/artist/analogLib
+|
+xrun: *W,DLCPTH (../cds.lib,3): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/artist/analogLib' (cds.lib command ignored).
+DEFINE US_8ths $CDS/IC/tools/dfII/etc/cdslib/sheets/US_8ths
+|
+xrun: *W,DLCPTH (../cds.lib,4): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/sheets/US_8ths' (cds.lib command ignored).
+DEFINE basic $CDS/IC/tools/dfII/etc/cdslib/basic
+|
+xrun: *W,DLCPTH (../cds.lib,5): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/basic' (cds.lib command ignored).
+DEFINE cdsDefTechLib $CDS/IC/tools/dfII/etc/cdsDefTechLib
+|
+xrun: *W,DLCPTH (../cds.lib,6): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdsDefTechLib' (cds.lib command ignored).
+DEFINE analogLib $CDS/IC/tools/dfII/etc/cdslib/artist/analogLib
+|
+xrun: *W,DLCPTH (../cds.lib,3): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/artist/analogLib' (cds.lib command ignored).
+DEFINE US_8ths $CDS/IC/tools/dfII/etc/cdslib/sheets/US_8ths
+|
+xrun: *W,DLCPTH (../cds.lib,4): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/sheets/US_8ths' (cds.lib command ignored).
+DEFINE basic $CDS/IC/tools/dfII/etc/cdslib/basic
+|
+xrun: *W,DLCPTH (../cds.lib,5): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/basic' (cds.lib command ignored).
+DEFINE cdsDefTechLib $CDS/IC/tools/dfII/etc/cdsDefTechLib
+|
+xrun: *W,DLCPTH (../cds.lib,6): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdsDefTechLib' (cds.lib command ignored).
+DEFINE analogLib $CDS/IC/tools/dfII/etc/cdslib/artist/analogLib
+|
+xrun: *W,DLCPTH (../cds.lib,3): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/artist/analogLib' (cds.lib command ignored).
+DEFINE US_8ths $CDS/IC/tools/dfII/etc/cdslib/sheets/US_8ths
+|
+xrun: *W,DLCPTH (../cds.lib,4): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/sheets/US_8ths' (cds.lib command ignored).
+DEFINE basic $CDS/IC/tools/dfII/etc/cdslib/basic
+|
+xrun: *W,DLCPTH (../cds.lib,5): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/basic' (cds.lib command ignored).
+DEFINE cdsDefTechLib $CDS/IC/tools/dfII/etc/cdsDefTechLib
+|
+xrun: *W,DLCPTH (../cds.lib,6): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdsDefTechLib' (cds.lib command ignored).
+DEFINE analogLib $CDS/IC/tools/dfII/etc/cdslib/artist/analogLib
+|
+xrun: *W,DLCPTH (../cds.lib,3): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/artist/analogLib' (cds.lib command ignored).
+DEFINE US_8ths $CDS/IC/tools/dfII/etc/cdslib/sheets/US_8ths
+|
+xrun: *W,DLCPTH (../cds.lib,4): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/sheets/US_8ths' (cds.lib command ignored).
+DEFINE basic $CDS/IC/tools/dfII/etc/cdslib/basic
+|
+xrun: *W,DLCPTH (../cds.lib,5): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/basic' (cds.lib command ignored).
+DEFINE cdsDefTechLib $CDS/IC/tools/dfII/etc/cdsDefTechLib
+|
+xrun: *W,DLCPTH (../cds.lib,6): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdsDefTechLib' (cds.lib command ignored).
+DEFINE analogLib $CDS/IC/tools/dfII/etc/cdslib/artist/analogLib
+|
+xrun: *W,DLCPTH (../cds.lib,3): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/artist/analogLib' (cds.lib command ignored).
+DEFINE US_8ths $CDS/IC/tools/dfII/etc/cdslib/sheets/US_8ths
+|
+xrun: *W,DLCPTH (../cds.lib,4): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/sheets/US_8ths' (cds.lib command ignored).
+DEFINE basic $CDS/IC/tools/dfII/etc/cdslib/basic
+|
+xrun: *W,DLCPTH (../cds.lib,5): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/basic' (cds.lib command ignored).
+DEFINE cdsDefTechLib $CDS/IC/tools/dfII/etc/cdsDefTechLib
+|
+xrun: *W,DLCPTH (../cds.lib,6): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdsDefTechLib' (cds.lib command ignored).
+DEFINE analogLib $CDS/IC/tools/dfII/etc/cdslib/artist/analogLib
+|
+xmsim: *W,DLCPTH (../cds.lib,3): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/artist/analogLib' (cds.lib command ignored).
+DEFINE US_8ths $CDS/IC/tools/dfII/etc/cdslib/sheets/US_8ths
+|
+xmsim: *W,DLCPTH (../cds.lib,4): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/sheets/US_8ths' (cds.lib command ignored).
+DEFINE basic $CDS/IC/tools/dfII/etc/cdslib/basic
+|
+xmsim: *W,DLCPTH (../cds.lib,5): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdslib/basic' (cds.lib command ignored).
+DEFINE cdsDefTechLib $CDS/IC/tools/dfII/etc/cdsDefTechLib
+|
+xmsim: *W,DLCPTH (../cds.lib,6): cds.lib Invalid path '/export/opt/cadence/installs/IC618/IC/tools/dfII/etc/cdsDefTechLib' (cds.lib command ignored).
+Loading snapshot worklib.neural_network_tb:v .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /export/opt/cadence/installs/XCELIUM2009/tools/xcelium/files/xmsimrc
+xcelium> run
+PASS pixel 0: score=15 class=0
+PASS pixel 1: score=38 class=0
+PASS pixel 2: score=16378 class=1
+PASS pixel 3: score=16370 class=1
+PASS pixel 4: score=5 class=0
+PASS pixel 5: score=16378 class=1
+PASS pixel 6: score=5 class=0
+PASS pixel 7: score=5 class=0
+PASS pixel 8: score=25 class=0
+PASS pixel 9: score=14731 class=1
+PASS pixel 10: score=14431 class=1
+PASS pixel 11: score=16234 class=1
+PASS pixel 12: score=16378 class=1
+PASS pixel 13: score=2426 class=0
+PASS pixel 14: score=20 class=0
+PASS pixel 15: score=16378 class=1
+PASS: 16 consecutive RGB vectors, score, class, and valid timing
+Simulation complete via $finish(1) at time 132600 PS + 0
+./bryan_neural_network_integration/rtl/neural_network_tb.v:102         $finish;
+xcelium> exit
+TOOL:	xrun(64)	20.09-s020: Exiting on Nov 08, 2026 at 02:54:56 PST  (total: 00:00:02)

@@ -1,0 +1,14 @@
+Loaded 60000 test vectors
+--------------------------------------------------
+PHASE 1: streaming test (20% idle cycles)
+  pixels sent          : 60000
+  pixels received      : 60000
+  score mismatches     : 0
+  class mismatches     : 0
+  latency errors       : 0
+  extra outputs        : 0
+  pixels classed white : 19206
+PHASE 2: mid-stream reset test passed
+--------------------------------------------------
+ALL CHECKS PASSED: 60000 pixels bit-exact, latency 7 cycles, reset OK
+--------------------------------------------------

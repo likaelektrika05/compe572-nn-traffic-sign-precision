@@ -1,0 +1,8 @@
+colors tested            : 16777216
+class mismatches         : 32617 (0.1944%)
+  fixed=1, MATLAB=0      : 30859
+  fixed=0, MATLAB=1      : 1758
+class agreement          : 99.8056%
+colors detected (MATLAB) : 5339836
+colors detected (RTL)    : 5368937
+max |score error|        : 0.06239
